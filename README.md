@@ -168,6 +168,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Intervention Engine](https://github.com/intervention-engine/ie) - Provides a web-application for data-driven team huddles.
   * [SMART Pediatric Growth Chart](https://github.com/smart-on-fhir/growth-chart-app) - Pediatric growth charts.
   * [Simple](https://github.com/simpledotorg/) - For clinicians to track patients with high blood pressure.
+  * [Yuan Doctor](https://www.yuandoctor.com/en/tools/wells_dvt) - Free bedside clinical calculators for licensed clinicians (Wells DVT, revised Geneva, sPESI, Padua, and 200+ scores); runs locally in the browser — no PHI upload; not an EMR; not a substitute for clinical judgment.
 
 ### PHR
   * [Fasten Health](https://github.com/fastenhealth/fasten-onprem) - open-source, self-hosted, personal/family electronic medical record aggregator
